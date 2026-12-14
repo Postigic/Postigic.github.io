@@ -90,7 +90,7 @@ function generateAchievements(data) {
         achievementsSection.appendChild(yearContainer);
         observeElements({
             elements: yearContainer,
-            desktopThreshold: 0.2,
+            desktopThreshold: 0.05,
             mobileThreshold: 0.05,
         });
     });
