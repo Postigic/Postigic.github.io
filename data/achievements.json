@@ -11,6 +11,11 @@
             "category": "Miscellaneous",
             "type": "Completion",
             "image": "ai4eds.webp"
+        },
+        {
+            "name": "SP Scholarship",
+            "category": "Academic",
+            "type": "Scholarship"
         }
     ],
     "2025": [
@@ -77,7 +82,7 @@
         {
             "name": "Edusave Scholarship",
             "category": "Academic",
-            "type": "Award",
+            "type": "Scholarship",
             "image": "scholarship_2025.webp"
         }
     ],
@@ -91,7 +96,7 @@
         {
             "name": "Edusave Scholarship",
             "category": "Academic",
-            "type": "Award",
+            "type": "Scholarship",
             "image": "scholarship_2024.webp"
         },
         {
@@ -151,7 +156,7 @@
         {
             "name": "Edusave Scholarship",
             "category": "Academic",
-            "type": "Award",
+            "type": "Scholarship",
             "image": "scholarship_2023.webp"
         },
         {
@@ -212,7 +217,7 @@
         {
             "name": "Edusave Scholarship",
             "category": "Academic",
-            "type": "Award",
+            "type": "Scholarship",
             "image": "scholarship_2022.webp"
         },
         {

@@ -116,6 +116,7 @@ function populateAchievementsFilter(data) {
         Participation: "bx-user",
         Placement: "bx-list-ol",
         Completion: "bx-check-circle",
+        Scholarship: "bxs-graduation",
     };
 
     Object.values(data)
