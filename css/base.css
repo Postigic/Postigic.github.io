@@ -1,7 +1,42 @@
+@font-face {
+    font-family: Latin Modern Roman;
+    src: url("../assets/fonts/lmroman10-regular.otf");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Latin Modern Roman;
+    src: url("../assets/fonts/lmroman10-bold.otf");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Latin Modern Roman;
+    src: url("../assets/fonts/lmroman10-italic.otf");
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Latin Modern Roman;
+    src: url("../assets/fonts/lmroman10-bolditalic.otf");
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Latin Modern Mono;
+    src: url("../assets/fonts/lmmono10-regular");
+    font-weight: 400;
+    font-style: normal;
+}
+
 * {
     margin: 0;
     padding: 0;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Latin Modern Roman", "Times New Roman", Georgia, serif;
     box-sizing: border-box;
 }
 
@@ -14,8 +49,8 @@
     --accent-color: #27272a;
 
     --title-text-color: #fff;
-    --text-color: #ccc;
-    --text-muted-color: #7b7b7b;
+    --text-color: #dadada;
+    --text-muted-color: #888888;
 
     /* hacky but i don't care */
     --radius-sm: 5px;
@@ -24,7 +59,7 @@
 
     --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.35);
 
-    --font-mono: ui-monospace, "DM Mono", monospace;
+    --font-mono: ui-monospace, "Latin Modern Mono", monospace;
 }
 
 html {

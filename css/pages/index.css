@@ -152,26 +152,13 @@
 .about .info .bio-text p a {
     color: var(--primary-color);
     text-decoration: none;
-    font-weight: 600;
-    transition: all 0.2s ease-in-out;
-    position: relative;
-    display: inline-block;
+    background: linear-gradient(var(--primary-color), var(--primary-color)) left
+        bottom / 0% 1.7px no-repeat;
+    transition: background-size 0.2s ease-in-out;
 }
 
-.about .info .bio-text p a:hover::after {
-    width: 100%;
-}
-
-.about .info .bio-text p a::after {
-    content: "";
-    display: inline-block;
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 0;
-    height: 1.7px;
-    background: var(--primary-color);
-    transition: width 0.2s ease-in-out;
+.about .info .bio-text p a:hover {
+    background-size: 100% 1.7px;
 }
 
 .about .info .bio-text ul {

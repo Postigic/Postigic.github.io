@@ -1,5 +1,11 @@
 [
     {
+        "url": "mailto:notpostigic@gmail.com",
+        "icon": "bx bxl-gmail",
+        "label": "Email",
+        "color": "#ea4335"
+    },
+    {
         "url": "https://github.com/Postigic",
         "icon": "bx bxl-github",
         "label": "GitHub",

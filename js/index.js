@@ -154,7 +154,10 @@ function initIndexPage() {
     loadSocials(document.getElementById("hero"));
     loadAchievementsPreview();
     loadProjectsPreview();
-    observeElements({ elements: document.querySelector(".about") });
+    observeElements({
+        elements: document.querySelector(".about"),
+        desktopThreshold: 0.6,
+    });
 }
 
 initIndexPage();
