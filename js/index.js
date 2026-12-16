@@ -156,7 +156,8 @@ function initIndexPage() {
     loadProjectsPreview();
     observeElements({
         elements: document.querySelector(".about"),
-        desktopThreshold: 0.6,
+        desktopThreshold: 0.2,
+        mobileThreshold: 0.2,
     });
 }
 
